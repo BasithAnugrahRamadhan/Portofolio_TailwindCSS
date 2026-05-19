@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-dark: #0b1d2a;
+  --color-ink: #e6f7ff;
+  --color-accent: #00bcd4;
+  --color-accent-hover: #00e5ff;
+  --color-card: rgba(15, 30, 45, 0.5);
+  --color-border-accent: rgba(0, 188, 212, 0.3);
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="/output.css">
+</head>
+<body class="margin-0 font-serif text-ink bg-[url('img/hoshimi-miyabi-dope-5120x2880-20500.jpg')] bg-cover bg-[70%_center] bg-no-repeat bg-fixed leading-relaxed relative isolate before:content-[''] before:fixed before:inset-0 before:bg-black/25 before:-z-10">
+
+    <header class="bg-[#0f1e2d]/70 border-b border-border-accent p-4 md:px-5 backdrop-blur-md">
+        <h1 class="text-2xl font-bold m-0 mb-2">Basith Anugrah Ramadhan</h1>
+        <nav>
+            <ul class="list-none p-0 m-0 flex gap-3 flex-wrap">
+                <li><a href="#about" class="no-underline text-accent px-2.5 py-1.5 border border-accent rounded-md transition duration-300 hover:bg-accent hover:text-black">About</a></li>
+                <li><a href="#projects" class="no-underline text-accent px-2.5 py-1.5 border border-accent rounded-md transition duration-300 hover:bg-accent hover:text-black">Projects</a></li>
+                <li><a href="#contact" class="no-underline text-accent px-2.5 py-1.5 border border-accent rounded-md transition duration-300 hover:bg-accent hover:text-black">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)] md:max-w-[960px] md:mx-auto md:my-6">
+        
+        <section id="hero" class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)] flex flex-col gap-3 items-center text-center md:flex-row md:justify-between md:text-left">
+            <div>
+                <h2 class="text-xl font-bold mb-2">Selamat Datang di Portofolio Saya</h2>
+                <p class="text-gray-300">Web Developer | Mobile Enthusiast.</p>
+            </div>
+            <img src="img/GG.jpeg" alt="Foto Profil" class="w-40 h-40 object-cover rounded-full border-4 border-accent" />
+        </section>
+
+        <article id="about" class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)]">
+            <h2 class="text-xl font-bold mb-2">Tentang saya</h2>
+            <p>Saya adalah Mahasiswa Teknik Informatika yang sedang Belajar Pemrograman Web.</p>
+        </article>
+
+        <section id="education" class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)]">
+            <h2 class="text-xl font-bold mb-4">Riwayat Pendidikan</h2>
+            <table class="w-full border-collapse">
+                <thead>
+                    <tr class="border border-border-accent">
+                        <th class="border border-border-accent p-2 text-center bg-[#0f1e2d]/50">Tahun</th>
+                        <th class="border border-border-accent p-2 text-center bg-[#0f1e2d]/50">Institusi</th>
+                        <th class="border border-border-accent p-2 text-center bg-[#0f1e2d]/50">Jurusan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="border border-border-accent p-2 text-center">2010-2011</td>
+                        <td class="border border-border-accent p-2 text-center">TK Islam Baitul Ihsan Perawang</td>
+                        <td class="border border-border-accent p-2 text-center">-</td>
+                    </tr>
+                    <tr>
+                        <td class="border border-border-accent p-2 text-center">2011-2017</td>
+                        <td class="border border-border-accent p-2 text-center">SDN 05 Perawang</td>
+                        <td class="border border-border-accent p-2 text-center">-</td>
+                    </tr>
+                    <tr>
+                        <td class="border border-border-accent p-2 text-center">2017-2023</td>
+                        <td class="border border-border-accent p-2 text-center">Pondok Modern Al-Kautsar Pekanbaru</td>
+                        <td class="border border-border-accent p-2 text-center">IPA</td>
+                    </tr>
+                    <tr>
+                        <td class="border border-border-accent p-2 text-center">2024-Sekarang</td>
+                        <td class="border border-border-accent p-2 text-center">Universitas Islam Riau</td>
+                        <td class="border border-border-accent p-2 text-center">Teknik Informatika</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projects" class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)]">
+            <h2 class="text-xl font-bold mb-2">Projects</h2>
+            <div class="p-2">
+                <h3 class="text-lg font-semibold text-accent">Website Portofolio</h3>
+                <p class="text-gray-300">Membuat website portofolio pribadi menggunakan HTML dan CSS.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="m-4 p-4 bg-card border border-border-accent rounded-xl backdrop-blur-md shadow-[0_0_20px_rgba(0,188,212,0.2)]">
+            <h2 class="text-xl font-bold mb-4">Hubungi Saya</h2>
+            <form action="" method="POST" class="grid grid-cols-1 gap-3 md:grid-cols-2">
+                <div class="md:col-span-1">
+                    <label for="name" class="block mb-1">Nama Lengkap:</label>
+                    <input type="text" id="name" name="name" required class="w-full px-2.5 py-2 border border-border-accent rounded-md bg-white/5 text-ink focus:outline-none focus:border-accent" />
+                </div>
+                <div class="md:col-span-1">
+                    <label for="email" class="block mb-1">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@gmail.com" required class="w-full px-2.5 py-2 border border-border-accent rounded-md bg-white/5 text-ink focus:outline-none focus:border-accent">
+                </div>
+                <div class="md:col-span-2">
+                    <label for="message" class="block mb-1">Pesan:</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-2.5 py-2 border border-border-accent rounded-md bg-white/5 text-ink focus:outline-none focus:border-accent"></textarea>
+                </div>
+                <button type="submit" class="px-5 py-2.5 border-0 rounded-md bg-accent text-black font-semibold cursor-pointer transition duration-300 col-span-1 justify-self-center w-fit hover:bg-accent-hover hover:shadow-[0_0_10px_#00e5ff] md:col-span-2">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="m-4 p-3 px-4 text-center border-t border-border-accent bg-[#0f1e2d]/70">
+        <p>&copy; 2024 Basith Anugrah Ramadhan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
